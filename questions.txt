@@ -1,29 +1,10 @@
-AVERAGE
-1. What was the average GDP growth rate (annual %) of Turkiye between 2021 and 2025?
-→ 5.85% (11.81, 5.44, 5.05, 3.33, 3.60)
-2. What was the average life expectancy at birth across the G7 countries (Canada, France, Germany, Italy, Japan, United Kingdom, United States) in 2024?
-→ 82.02 years
-
-MIN
-3. Which country had the lowest access to electricity (% of population) in 2024 (countries only), and what was the value?
-→ South Sudan, 5.4%
-4. In which year between 2021 and 2025 did Turkiye have its lowest consumer price inflation, and what was the rate?
-→ 2021, 19.60%
-
-MAX
-5. Which country had the highest consumer price inflation in 2023 (countries only), and what was the rate?
-→ Lebanon, 221.34%. Argentina was second with 133.49%.
-6. Which country had the highest PM2.5 air pollution (mean annual exposure, µg/m³) in 2023 (countries only)?
-→ Qatar, 107.76 µg/m³
-
-TOTAL (SUM)
-7. What was the total population of the G7 countries combined in 2025?
-→ 787,417,486
-8. What were the combined total greenhouse gas emissions (Mt CO2e, excluding LULUCF) of China, the United States and India in 2024?
-→ 25,819.91 Mt CO2e. This is about 48.5% of the world total.
-
-COUNT
-9. How many countries had negative GDP growth (below 0%) in 2023 (countries only)?
-→ 24 countries (Germany, Argentina, Sweden and others), out of 204 countries with data.
-10. How many countries had 100% access to electricity in 2024 (countries only)?
-→ 122 countries, out of 215 countries with data.
+What is the average life expectancy at birth for each region?
+What is the maximum GDP per capita in each income group?
+What is the total population of each region in 2021?
+What is the average share of individuals using the Internet for each income group by year?
+How many countries belong to each lending type?
+What is the average PM2.5 exposure for each income group?
+What is the total greenhouse gas emission (Mt CO2e) for each region in 2021?
+What are the minimum and maximum unemployment rates for each region?
+What is the average GDP growth for each region per year?
+What is the average share of renewable energy consumption for each income group?
